@@ -77,78 +77,78 @@
       "version": "2.0.2"
     }
   },
-  "fetchedAt": "2026-11-29T20:40:35.514Z",
+  "fetchedAt": "2026-11-30T08:39:42.498Z",
   "source": "github-api",
   "beta": {
-    "tag": "v2.0.3-Beta.3-tauri",
-    "version": "2.0.3-Beta.3",
-    "name": "OpenLess 2.0.3-Beta.3+build.noask.20261123",
-    "publishedAt": "2026-11-23T10:37:21Z",
-    "htmlUrl": "https://github.com/Open-Less/openless/releases/tag/v2.0.3-Beta.3-tauri",
+    "tag": "v2.0.3-Beta.4-tauri",
+    "version": "2.0.3-Beta.4",
+    "name": "OpenLess 2.0.3-Beta.4",
+    "publishedAt": "2026-11-30T02:30:52Z",
+    "htmlUrl": "https://github.com/Open-Less/openless/releases/tag/v2.0.3-Beta.4-tauri",
     "prerelase": true,
     "assets": {
-      "harmonyArm": {
-        "name": "OpenLess_harmony_arm64.hap",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.3-tauri/OpenLess_harmony_arm64.hap",
-        "size": 65524687,
-        "tag": "v2.0.3-Beta.3-tauri",
-        "version": "2.0.3-Beta.3"
-      },
       "checksums": {
         "name": "SHA256SUMS",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.3-tauri/SHA256SUMS",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.4-tauri/SHA256SUMS",
         "size": 95,
-        "tag": "v2.0.3-Beta.3-tauri",
-        "version": "2.0.3-Beta.3"
+        "tag": "v2.0.3-Beta.4-tauri",
+        "version": "2.0.3-Beta.4"
       },
-      "androidArm64": {
-        "name": "OpenLess_2.0.3-Beta.3+build.noask.20261123_arm64-v8a.apk",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.3-tauri/OpenLess_2.0.3-Beta.3%2Bbuild.noask.20261123_arm64-v8a.apk",
-        "size": 147390849,
-        "tag": "v2.0.3-Beta.3-tauri",
-        "version": "2.0.3-Beta.3"
+      "harmonyArm": {
+        "name": "OpenLess_harmony_arm64.hap",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.4-tauri/OpenLess_harmony_arm64.hap",
+        "size": 66132242,
+        "tag": "v2.0.3-Beta.4-tauri",
+        "version": "2.0.3-Beta.4"
       },
       "androidX86": {
-        "name": "OpenLess_2.0.3-Beta.3+build.noask.20261123_x86.apk",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.3-tauri/OpenLess_2.0.3-Beta.3%2Bbuild.noask.20261123_x86.apk",
-        "size": 117567039,
-        "tag": "v2.0.3-Beta.3-tauri",
-        "version": "2.0.3-Beta.3"
+        "name": "OpenLess_2.0.3-Beta.4_x86.apk",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.4-tauri/OpenLess_2.0.3-Beta.4_x86.apk",
+        "size": 118039043,
+        "tag": "v2.0.3-Beta.4-tauri",
+        "version": "2.0.3-Beta.4"
+      },
+      "androidArm64": {
+        "name": "OpenLess_2.0.3-Beta.4_arm64-v8a.apk",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.4-tauri/OpenLess_2.0.3-Beta.4_arm64-v8a.apk",
+        "size": 147816837,
+        "tag": "v2.0.3-Beta.4-tauri",
+        "version": "2.0.3-Beta.4"
       },
       "androidArmv7": {
-        "name": "OpenLess_2.0.3-Beta.3+build.noask.20261123_armeabi-v7a.apk",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.3-tauri/OpenLess_2.0.3-Beta.3%2Bbuild.noask.20261123_armeabi-v7a.apk",
-        "size": 102456287,
-        "tag": "v2.0.3-Beta.3-tauri",
-        "version": "2.0.3-Beta.3"
+        "name": "OpenLess_2.0.3-Beta.4_armeabi-v7a.apk",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.4-tauri/OpenLess_2.0.3-Beta.4_armeabi-v7a.apk",
+        "size": 103326267,
+        "tag": "v2.0.3-Beta.4-tauri",
+        "version": "2.0.3-Beta.4"
       },
       "androidX86_64": {
-        "name": "OpenLess_2.0.3-Beta.3+build.noask.20261123_x86_64.apk",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.3-tauri/OpenLess_2.0.3-Beta.3%2Bbuild.noask.20261123_x86_64.apk",
-        "size": 122287520,
-        "tag": "v2.0.3-Beta.3-tauri",
-        "version": "2.0.3-Beta.3"
+        "name": "OpenLess_2.0.3-Beta.4_x86_64.apk",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.4-tauri/OpenLess_2.0.3-Beta.4_x86_64.apk",
+        "size": 122682912,
+        "tag": "v2.0.3-Beta.4-tauri",
+        "version": "2.0.3-Beta.4"
       },
       "macosArm": {
-        "name": "OpenLess_2.0.3-Beta.3+build.noask.20261123_aarch64.dmg",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.3-tauri/OpenLess_2.0.3-Beta.3%2Bbuild.noask.20261123_aarch64.dmg",
-        "size": 40612485,
-        "tag": "v2.0.3-Beta.3-tauri",
-        "version": "2.0.3-Beta.3"
+        "name": "OpenLess_2.0.3-Beta.4_aarch64.dmg",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.4-tauri/OpenLess_2.0.3-Beta.4_aarch64.dmg",
+        "size": 42919056,
+        "tag": "v2.0.3-Beta.4-tauri",
+        "version": "2.0.3-Beta.4"
       },
       "windowsX64": {
-        "name": "OpenLess_2.0.3-Beta.3+build.noask.20261123_x64-setup.exe",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.3-tauri/OpenLess_2.0.3-Beta.3%2Bbuild.noask.20261123_x64-setup.exe",
-        "size": 26237654,
-        "tag": "v2.0.3-Beta.3-tauri",
-        "version": "2.0.3-Beta.3"
+        "name": "OpenLess_2.0.3-Beta.4_x64-setup.exe",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.4-tauri/OpenLess_2.0.3-Beta.4_x64-setup.exe",
+        "size": 27928320,
+        "tag": "v2.0.3-Beta.4-tauri",
+        "version": "2.0.3-Beta.4"
       },
       "macosIntel": {
-        "name": "OpenLess_2.0.3-Beta.3+build.noask.20261123_x64.dmg",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.3-tauri/OpenLess_2.0.3-Beta.3%2Bbuild.noask.20261123_x64.dmg",
-        "size": 42060634,
-        "tag": "v2.0.3-Beta.3-tauri",
-        "version": "2.0.3-Beta.3"
+        "name": "OpenLess_2.0.3-Beta.4_x64.dmg",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.3-Beta.4-tauri/OpenLess_2.0.3-Beta.4_x64.dmg",
+        "size": 44626741,
+        "tag": "v2.0.3-Beta.4-tauri",
+        "version": "2.0.3-Beta.4"
       }
     }
   }
