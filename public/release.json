@@ -27,20 +27,6 @@
       "tag": "v2.0.4-tauri",
       "version": "2.0.4"
     },
-    "androidArm64": {
-      "name": "OpenLess_2.0.4_arm64-v8a.apk",
-      "url": "https://github.com/Open-Less/openless/releases/download/v2.0.4-tauri/OpenLess_2.0.4_arm64-v8a.apk",
-      "size": 147637847,
-      "tag": "v2.0.4-tauri",
-      "version": "2.0.4"
-    },
-    "androidArmv7": {
-      "name": "OpenLess_2.0.4_armeabi-v7a.apk",
-      "url": "https://github.com/Open-Less/openless/releases/download/v2.0.4-tauri/OpenLess_2.0.4_armeabi-v7a.apk",
-      "size": 102469301,
-      "tag": "v2.0.4-tauri",
-      "version": "2.0.4"
-    },
     "windowsX64": {
       "name": "OpenLess_2.0.4_x64-setup.exe",
       "url": "https://github.com/Open-Less/openless/releases/download/v2.0.4-tauri/OpenLess_2.0.4_x64-setup.exe",
@@ -62,20 +48,6 @@
       "tag": "v2.0.4-tauri",
       "version": "2.0.4"
     },
-    "androidX86": {
-      "name": "OpenLess_2.0.4_x86.apk",
-      "url": "https://github.com/Open-Less/openless/releases/download/v2.0.4-tauri/OpenLess_2.0.4_x86.apk",
-      "size": 117904285,
-      "tag": "v2.0.4-tauri",
-      "version": "2.0.4"
-    },
-    "androidX86_64": {
-      "name": "OpenLess_2.0.4_x86_64.apk",
-      "url": "https://github.com/Open-Less/openless/releases/download/v2.0.4-tauri/OpenLess_2.0.4_x86_64.apk",
-      "size": 122579822,
-      "tag": "v2.0.4-tauri",
-      "version": "2.0.4"
-    },
     "harmonyArm": {
       "name": "OpenLess_harmony_arm64.hap",
       "url": "https://github.com/Open-Less/openless/releases/download/v2.0.4-tauri/OpenLess_harmony_arm64.hap",
@@ -91,7 +63,7 @@
       "version": "2.0.4"
     }
   },
-  "fetchedAt": "2026-12-08T18:44:39.039Z",
+  "fetchedAt": "2026-12-09T11:39:50.237Z",
   "source": "github-api",
   "beta": null
 }
