@@ -63,7 +63,79 @@
       "version": "2.0.4"
     }
   },
-  "fetchedAt": "2026-12-09T11:39:50.237Z",
+  "fetchedAt": "2026-12-10T03:18:38.526Z",
   "source": "github-api",
-  "beta": null
+  "beta": {
+    "tag": "v2.0.5-Beta.1-tauri",
+    "version": "2.0.5-Beta.1",
+    "name": "OpenLess 2.0.5-Beta.1",
+    "publishedAt": "2026-12-09T13:10:20Z",
+    "htmlUrl": "https://github.com/Open-Less/openless/releases/tag/v2.0.5-Beta.1-tauri",
+    "prerelase": true,
+    "assets": {
+      "macosArm": {
+        "name": "OpenLess_2.0.5-Beta.1_aarch64.dmg",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_2.0.5-Beta.1_aarch64.dmg",
+        "size": 39920637,
+        "tag": "v2.0.5-Beta.1-tauri",
+        "version": "2.0.5-Beta.1"
+      },
+      "androidArm64": {
+        "name": "OpenLess_2.0.5-Beta.1_arm64-v8a.apk",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_2.0.5-Beta.1_arm64-v8a.apk",
+        "size": 150259299,
+        "tag": "v2.0.5-Beta.1-tauri",
+        "version": "2.0.5-Beta.1"
+      },
+      "androidArmv7": {
+        "name": "OpenLess_2.0.5-Beta.1_armeabi-v7a.apk",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_2.0.5-Beta.1_armeabi-v7a.apk",
+        "size": 104844925,
+        "tag": "v2.0.5-Beta.1-tauri",
+        "version": "2.0.5-Beta.1"
+      },
+      "windowsX64": {
+        "name": "OpenLess_2.0.5-Beta.1_x64-setup.exe",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_2.0.5-Beta.1_x64-setup.exe",
+        "size": 26514878,
+        "tag": "v2.0.5-Beta.1-tauri",
+        "version": "2.0.5-Beta.1"
+      },
+      "macosIntel": {
+        "name": "OpenLess_2.0.5-Beta.1_x64.dmg",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_2.0.5-Beta.1_x64.dmg",
+        "size": 40837449,
+        "tag": "v2.0.5-Beta.1-tauri",
+        "version": "2.0.5-Beta.1"
+      },
+      "androidX86": {
+        "name": "OpenLess_2.0.5-Beta.1_x86.apk",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_2.0.5-Beta.1_x86.apk",
+        "size": 121066369,
+        "tag": "v2.0.5-Beta.1-tauri",
+        "version": "2.0.5-Beta.1"
+      },
+      "androidX86_64": {
+        "name": "OpenLess_2.0.5-Beta.1_x86_64.apk",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_2.0.5-Beta.1_x86_64.apk",
+        "size": 125381118,
+        "tag": "v2.0.5-Beta.1-tauri",
+        "version": "2.0.5-Beta.1"
+      },
+      "harmonyArm": {
+        "name": "OpenLess_harmony_arm64.hap",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_harmony_arm64.hap",
+        "size": 66878914,
+        "tag": "v2.0.5-Beta.1-tauri",
+        "version": "2.0.5-Beta.1"
+      },
+      "checksums": {
+        "name": "SHA256SUMS",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/SHA256SUMS",
+        "size": 1069,
+        "tag": "v2.0.5-Beta.1-tauri",
+        "version": "2.0.5-Beta.1"
+      }
+    }
+  }
 }
