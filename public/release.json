@@ -63,22 +63,43 @@
       "version": "2.0.4"
     }
   },
-  "fetchedAt": "2026-12-16T21:12:29.277Z",
+  "fetchedAt": "2026-12-17T06:04:47.347Z",
   "source": "github-api",
   "beta": {
-    "tag": "v2.0.5-Beta.1-tauri",
-    "version": "2.0.5-Beta.1",
-    "name": "OpenLess 2.0.5-Beta.1",
-    "publishedAt": "2026-12-09T13:10:20Z",
-    "htmlUrl": "https://github.com/Open-Less/openless/releases/tag/v2.0.5-Beta.1-tauri",
+    "tag": "v2.0.5-Beta.2-tauri",
+    "version": "2.0.5-Beta.2",
+    "name": "OpenLess 2.0.5-Beta.2",
+    "publishedAt": "2026-12-17T05:54:32Z",
+    "htmlUrl": "https://github.com/Open-Less/openless/releases/tag/v2.0.5-Beta.2-tauri",
     "prerelase": true,
     "assets": {
       "macosArm": {
-        "name": "OpenLess_2.0.5-Beta.1_aarch64.dmg",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_2.0.5-Beta.1_aarch64.dmg",
-        "size": 39920637,
-        "tag": "v2.0.5-Beta.1-tauri",
-        "version": "2.0.5-Beta.1"
+        "name": "OpenLess_2.0.5-Beta.2_aarch64.dmg",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.2-tauri/OpenLess_2.0.5-Beta.2_aarch64.dmg",
+        "size": 41355531,
+        "tag": "v2.0.5-Beta.2-tauri",
+        "version": "2.0.5-Beta.2"
+      },
+      "windowsX64": {
+        "name": "OpenLess_2.0.5-Beta.2_x64-setup.exe",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.2-tauri/OpenLess_2.0.5-Beta.2_x64-setup.exe",
+        "size": 31863773,
+        "tag": "v2.0.5-Beta.2-tauri",
+        "version": "2.0.5-Beta.2"
+      },
+      "macosIntel": {
+        "name": "OpenLess_2.0.5-Beta.2_x64.dmg",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.2-tauri/OpenLess_2.0.5-Beta.2_x64.dmg",
+        "size": 41647458,
+        "tag": "v2.0.5-Beta.2-tauri",
+        "version": "2.0.5-Beta.2"
+      },
+      "checksums": {
+        "name": "SHA256SUMS",
+        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.2-tauri/SHA256SUMS",
+        "size": 575,
+        "tag": "v2.0.5-Beta.2-tauri",
+        "version": "2.0.5-Beta.2"
       },
       "androidArm64": {
         "name": "OpenLess_2.0.5-Beta.1_arm64-v8a.apk",
@@ -91,20 +112,6 @@
         "name": "OpenLess_2.0.5-Beta.1_armeabi-v7a.apk",
         "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_2.0.5-Beta.1_armeabi-v7a.apk",
         "size": 104844925,
-        "tag": "v2.0.5-Beta.1-tauri",
-        "version": "2.0.5-Beta.1"
-      },
-      "windowsX64": {
-        "name": "OpenLess_2.0.5-Beta.1_x64-setup.exe",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_2.0.5-Beta.1_x64-setup.exe",
-        "size": 26514878,
-        "tag": "v2.0.5-Beta.1-tauri",
-        "version": "2.0.5-Beta.1"
-      },
-      "macosIntel": {
-        "name": "OpenLess_2.0.5-Beta.1_x64.dmg",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_2.0.5-Beta.1_x64.dmg",
-        "size": 40837449,
         "tag": "v2.0.5-Beta.1-tauri",
         "version": "2.0.5-Beta.1"
       },
@@ -126,13 +133,6 @@
         "name": "OpenLess_harmony_arm64.hap",
         "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/OpenLess_harmony_arm64.hap",
         "size": 66878914,
-        "tag": "v2.0.5-Beta.1-tauri",
-        "version": "2.0.5-Beta.1"
-      },
-      "checksums": {
-        "name": "SHA256SUMS",
-        "url": "https://github.com/Open-Less/openless/releases/download/v2.0.5-Beta.1-tauri/SHA256SUMS",
-        "size": 1069,
         "tag": "v2.0.5-Beta.1-tauri",
         "version": "2.0.5-Beta.1"
       }
